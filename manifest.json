@@ -4,12 +4,6 @@
   "version": "1.0",
   "description": "Right-click selected text and rephrase it using OpenAI, Google AI Studio (Gemini), or Groq. Shows the result in a popup with a copy button.",
 
-  "browser_specific_settings": {
-    "gecko": {
-      "id": "jarzebowski.andrzej@gmail.com"
-    }
-  },
-
   "permissions": [
     "contextMenus",
     "activeTab",
@@ -29,7 +23,9 @@
         "id": "@refraze-ai-extension-without-data-collection",
         "data_collection_permissions": {
           "required": [
-            "none"
+            "authenticationInfo",
+            "personalCommunications",
+            "websiteContent"
           ]
          }
       }

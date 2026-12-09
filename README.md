@@ -78,6 +78,7 @@ rephrase-extension/
 
 - Model IDs for Gemini and Groq change periodically as providers release new versions. If you get a "model not found" error, update the `defaultModel` value for that provider in `background.js`.
 - Rephrasing sends the selected text to a third-party API. Don't use this on sensitive or private text unless you're comfortable with that provider's data handling.
+- The selected provider also receives the API key for the duration of each rephrasing request. API keys are stored in the browser's local extension storage and should not be shared or entered here if the browser profile is not trusted.
 - Free-tier providers (Gemini, Groq) enforce rate limits — heavy use may hit them.
 
 ## License
